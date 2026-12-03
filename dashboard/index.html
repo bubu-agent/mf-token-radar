@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied launch value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span>TOKEN RADAR</div>
+  <p class="tag">Which protocol with no token recorded is worth farming next — ranked by what its launch would be worth.</p>
+  <p class="meta" id="meta">Loading snapshot…</p>
+</header>
+<section class="how" id="how">
+  <h2>How the ranking works</h2>
+  <p>Implied value = TVL × the category's FDV/TVL multiple (the median of token-bearing peers in the same category, learned from this snapshot) × 7-day growth × a maturity factor for how long the protocol has run with no token recorded × a chain-breadth factor × a launch-likelihood factor for its category. Every number comes from the snapshot; no protocol is ranked by name. Protocols whose token already trades are listed separately below the board — they are not farmable launches.</p>
+  <p class="note">“Records no token” means DefiLlama records no token for the protocol — not proof it has none. Farm steps name what each step costs and how long it takes.</p>
+</section>
+<section class="controls" aria-label="Board controls">
+  <input id="q" type="search" placeholder="Search name or slug…" aria-label="Search protocols">
+  <select id="cat" aria-label="Filter by category"><option value="">All categories</option></select>
+  <select id="chain" aria-label="Filter by chain"><option value="">All chains</option></select>
+  <select id="status" aria-label="Filter by status">
+    <option value="pre">Pre-token board</option>
+    <option value="watch">Watchlist only</option>
+    <option value="live">Already trading (separate)</option>
+  </select>
+  <span class="count" id="count"></span>
+</section>
+<main>
+  <table id="board" aria-label="Ranked board">
+    <thead><tr>
+      <th data-sort="rank">#</th><th data-sort="name">Protocol</th><th data-sort="category">Category</th>
+      <th data-sort="chains">Chains</th><th data-sort="tvl_usd">TVL</th><th data-sort="change_7d">7d</th>
+      <th data-sort="age_days">Age</th><th data-sort="implied_value_usd">Implied value ↓</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="empty" id="empty" hidden>No protocol matches this filter.</p>
+  <section class="detail" id="detail" hidden aria-label="Protocol detail"></section>
+  <section class="live" id="live" aria-label="Already trading"></section>
+</main>
+<footer><p>Token Radar · <span id="footrows"></span> · snapshot <span id="asof"></span> · source: DefiLlama protocols endpoint · implied values are this radar's own claim, not make.fun's.</p></footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

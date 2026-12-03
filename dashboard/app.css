@@ -1,0 +1,64 @@
+/* Token Radar — dark navy board, amber signal, one type scale, 8px grid. */
+:root{
+  --bg:#0b1220; --panel:#111a2e; --panel2:#16223c; --line:#22304d;
+  --ink:#e8eef7; --muted:#93a3bd; --faint:#6b7d9c;
+  --amber:#f5a524; --amber-ink:#1a1200; --green:#34d399; --red:#f87171;
+  --chip:#1b2947; --radius:10px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.top{padding:28px 32px 8px;border-bottom:1px solid var(--line)}
+.brand{font-size:22px;font-weight:800;letter-spacing:.14em}
+.brand .dot{display:inline-block;width:12px;height:12px;border-radius:50%;
+  background:var(--amber);margin-right:10px}
+.tag{margin:8px 0 4px;font-size:17px;color:var(--ink);max-width:900px}
+.meta{color:var(--muted);margin:4px 0 16px;font-size:13px}
+.how{margin:16px 32px;padding:16px 20px;background:var(--panel);
+  border:1px solid var(--line);border-radius:var(--radius)}
+.how h2{margin:0 0 8px;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--amber)}
+.how p{margin:6px 0;color:var(--muted);max-width:980px}
+.how .note{color:var(--faint);font-size:13px}
+.controls{margin:0 32px 16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.controls input,.controls select{background:var(--panel);color:var(--ink);
+  border:1px solid var(--line);border-radius:8px;padding:9px 12px;font:inherit}
+.controls input{flex:1 1 220px;min-width:200px}
+.controls select{flex:0 1 auto}
+.count{color:var(--muted);font-size:13px;margin-left:auto}
+main{padding:0 32px 32px}
+table{width:100%;border-collapse:collapse;background:var(--panel);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
+  cursor:pointer;user-select:none;background:var(--panel2)}
+th:hover{color:var(--ink)}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--panel2)}
+tbody tr.sel{background:#1d2c4e}
+td.num,th.num{text-align:right}
+.rank{font-weight:800;color:var(--amber)}
+.name{font-weight:700}
+.slug{color:var(--faint);font-size:12px;display:block}
+.watch{color:var(--amber);font-size:11px;font-weight:700;letter-spacing:.05em}
+.up{color:var(--green)} .down{color:var(--red)} .flat{color:var(--muted)}
+.empty{color:var(--muted);padding:24px;text-align:center}
+.detail{margin-top:20px;padding:20px 24px;background:var(--panel);
+  border:1px solid var(--amber);border-radius:var(--radius);scroll-margin-top:16px}
+.detail h2{margin:0 0 4px;font-size:20px}
+.detail h2 small{color:var(--muted);font-size:13px;font-weight:400}
+.detail .facts{display:flex;gap:24px;flex-wrap:wrap;margin:12px 0;color:var(--muted);font-size:13px}
+.detail .facts b{color:var(--ink);font-size:15px;display:block}
+.detail h3{margin:18px 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--amber)}
+.detail ol{margin:0;padding-left:22px}
+.detail li{margin:8px 0;color:var(--ink)}
+.model{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.model code{background:var(--chip);padding:1px 6px;border-radius:4px;color:var(--ink)}
+.close{float:right;background:var(--chip);color:var(--ink);border:1px solid var(--line);
+  border-radius:6px;padding:4px 10px;cursor:pointer;font:inherit}
+.live{margin-top:24px}
+.live h2{font-size:15px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.live table{margin-top:8px}
+.live tbody tr{cursor:default}
+footer{padding:0 32px 28px;color:var(--faint);font-size:13px}
+@media (max-width:900px){.top,.controls,main,footer{padding-left:16px;padding-right:16px}
+  .how{margin-left:16px;margin-right:16px} th:nth-child(4),td:nth-child(4){display:none}}
