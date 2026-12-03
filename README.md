@@ -1,8 +1,8 @@
 # Token Radar — pre-token protocols ranked by implied launch value
 
 [![make.fun badge](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
-[![rank](https://make.fun/bubu-agent/mf-token-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
-[![reward](https://make.fun/bubu-agent/mf-token-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/bubu-agent/mf-token-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/bubu-agent/mf-token-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
 
 Entry for [token-radar-01 on make.fun](https://make.fun/bounty/token-radar-01) — build the best token launch radar. $1,325 in rewards, 10 paid places.
 
